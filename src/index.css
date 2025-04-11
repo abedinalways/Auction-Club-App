@@ -1,0 +1,5 @@
+body{
+   font-family: "Sora", sans-serif;
+}
+@import "tailwindcss";
+@plugin "daisyui";

@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "title": "Vintage Leica M3 Camera",
+    "description": "Classic 35mm rangefinder camera from the 1950s, in excellent working condition with original leather case.",
+    "currentBidPrice": "$2,450",
+    "timeLeft": "3h 20m",
+    "bidsCount": 12,
+    "image": "https://i.ibb.co.com/wNp3kSTX/Bid1-min.png"
+  },
+  {
+    "id": 2,
+    "title": "1965 Gibson SG Standard Electric Guitar",
+    "description": "Iconic vintage guitar with original hardware and cherry red finish, perfect for collectors and players alike.",
+    "currentBidPrice": "$7,800",
+    "timeLeft": "5h 10m",
+    "bidsCount": 22,
+    "image": "https://i.ibb.co.com/LX80KB1N/Bid2-min.png"
+  },
+  {
+    "id": 3,
+    "title": "Original Apple Macintosh 128K (1984)",
+    "description": "First-generation Macintosh computer from 1984, includes keyboard, mouse, and rare carrying case.",
+    "currentBidPrice": "$3,200",
+    "timeLeft": "1h 45m",
+    "bidsCount": 18,
+    "image": "https://i.ibb.co.com/7xn7gQTs/Bid3-min.png"
+  },
+  {
+    "id": 4,
+    "title": "Rolex Submariner 16610",
+    "description": "Luxury Swiss dive watch with stainless steel case and black dial, circa early 2000s.",
+    "currentBidPrice": "$9,250",
+    "timeLeft": "2h 30m",
+    "bidsCount": 27,
+    "image": "https://i.ibb.co.com/Xrd5QXh7/Bid4-min.png"
+  },
+  {
+    "id": 5,
+    "title": "First edition 'The Great Gatsby' by F. Scott Fitz",
+    "description": "Rare first edition, first printing of F. Scott Fitzgerald’s iconic novel, published in 1925.",
+    "currentBidPrice": "$18,500",
+    "timeLeft": "6h 5m",
+    "bidsCount": 31,
+    "image": "https://i.ibb.co.com/wNj02Cc9/Bid6-min.png"
+  },
+  {
+    "id": 6,
+    "title": "Mid-Century Modern Eames Lounge Chair",
+    "description": "Original Eames Lounge Chair and Ottoman, rosewood veneer with black leather, excellent condition.",
+    "currentBidPrice": "$4,700",
+    "timeLeft": "4h 10m",
+    "bidsCount": 15,
+    "image": "https://i.ibb.co.com/RkvggY9S/Bid5-min.png"
+  },
+  {
+    "id": 7,
+    "title": "Banksy Original Screen Print",
+    "description": "Authentic limited edition screen print by the elusive artist Banksy, comes with COA.",
+    "currentBidPrice": "$27,500",
+    "timeLeft": "7h 30m",
+    "bidsCount": 9,
+    "image": "https://i.ibb.co.com/ns6f1b0v/Bid7-min.png"
+  }
+]
