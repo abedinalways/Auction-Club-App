@@ -1,7 +1,7 @@
 # 🏷️ Auction Club
 
 <p align="center">
-  <img src="./assets/auction-club-logo.png" alt="Auction Club Logo"/>
+  <img src="./assets/auction-club-logo.png" alt="Auction Club Logo" width="300"/>
 </p>
 
 **Auction Club** is a modern, responsive, and interactive auction web application built with **React**. It offers users a clean and intuitive experience to explore auction items and place simulated bids in a sleek, professional environment.
